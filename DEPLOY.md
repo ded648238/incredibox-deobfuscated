@@ -24,16 +24,12 @@ API-бэкендом: локально, на своём сервере (systemd 
 ## 3. Получение файлов
 
 ```bash
-# 3.1. клонировать репозиторий
 git clone https://github.com/ded648238/incredibox-deobfuscated.git
 cd incredibox-deobfuscated
-
-# 3.2. получить статику assets/www из APK (если её нет в репо)
-unzip -q incredibox-deobfuscated.apk "assets/www/*" -d apk_extract
-mv apk_extract/assets/www ./assets
 ```
 
-> Если в репо уже есть `assets/` — шаг 3.2 пропускаем.
+Статика `assets/www/` (1019 файлов) уже включена в репозиторий — отдельно
+извлекать её из APK не нужно.
 
 ## 4. Быстрый старт (локально)
 

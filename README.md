@@ -14,8 +14,10 @@ Wildroid.ru, `id_port=1754`) и **локальный API-бэкенд** для �
 
 - **`DEPLOY.md`** — полный гайд: запуск локально, деплой (systemd / PM2 / Docker),
   обратный прокси nginx + HTTPS (Let's Encrypt), файрвол, частые проблемы.
+- **`BUILD_APK.md`** — гайд по пересборке APK (+ скрипт `build-apk.sh`).
 - Готовые примеры: `deploy/incredibox.service`, `deploy/nginx.conf.example`,
   `deploy/Dockerfile`.
+- Статика игры `assets/www/` (1019 файлов) включена в репозиторий.
 
 ## Содержимое
 
